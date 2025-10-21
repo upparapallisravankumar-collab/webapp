@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+  <meta charset="UTF-8">
+  <title>Sattibabu Biryani</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #fffaf2;
+      color: #333333;
+    }
+ 
+     header {
+      background-color: #b33939;
+      color: white;
+      text-align: center;
+      padding: 30px 10px;
+    }
+ 
+    nav {
+      background-color: #f39c12;
+      padding: 10px 0;
+    }
+ 
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      margin: 0;
+      padding: 0;
+    }
+ 
+    nav li {
+      margin: 0 15px;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+ 
+    section {
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+ 
+    h2 {
+      color: #b33939;
+    }
+ 
+   
+    .image-gallery {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 20px;
+    }
+ 
+    .image-gallery figure {
+      text-align: center;
+      margin: 0;
+    }
+ 
+    .image-gallery img {
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+ 
+    .image-gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    }
+ 
+    figcaption {
+      margin-top: 10px;
+      font-style: italic;
+    }
+ 
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+ 
+    th,
+    td {
+      border: 1px solid #aaa;
+      padding: 10px;
+      text-align: left;
+    }
+ 
+    th {
+      background-color: #f7d794;
+    }
+ 
+    tr:nth-child(even) {
+      background-color: #fff4e6;
+    }
+ 
+    form {
+      background-color: #fff0e6;
+      padding: 20px;
+      border-radius: 8px;
+    }
+ 
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+ 
+    input,
+    button {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+ 
+    button {
+      background-color: #b33939;
+      color: white;
+      font-weight: bold;
+      margin-top: 15px;
+      cursor: pointer;
+    }
+ 
+    button:hover {
+      background-color: #a93226;
+    }
+ 
+    footer {
+      text-align: center;
+      background-color: #b33939;
+      color: white;
+      padding: 20px;
+      margin-top: 40px;
+    }
+ 
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        align-items: center;
+      }
+ 
+      .image-gallery {
+        flex-direction: column;
+        align-items: center;
+      }
+ 
+      .image-gallery img {
+        width: 90%;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+ 
+<body>
+ 
+  <header>
+    <h1>Welcome to Sattibabu Biryani</h1>
+    <p>Your go-to place for mouth-watering food</p>
+  </header>
+ 
+  <nav>
+    <ul>
+      <li>Home</li>
+      <li>Menu</li>
+      <li>About Us</li>
+      <li>Contact</li>
+    </ul>
+  </nav>
+ 
+  <section>
+    <h2 style="text-align: center;">Our Special Dishes</h2>
+ 
+    <div class="image-gallery">
+      <figure>
+        <img src="images.jpg" alt="Delicious Chicken Biryani">
+        <figcaption><b>Chicken Fry Piece Biryani</b></figcaption>
+      </figure>
+ 
+      <figure>
+        <img src="image.jpg" alt="Tasty Mutton Biryani">
+        <figcaption><b>Mutton Boneless Biryani</b></figcaption>
+      </figure>
+ 
+      <figure>
+        <img src="imagess.jpg" alt="Super Taste Roast Biryani">
+        <figcaption><b>Chicken Roast Biryani</b></figcaption>
+      </figure>
+    </div>
+  </section>
+ 
+  <section>
+    <h2>Menu</h2>
+    <table>
+      <tr>
+        <th><b>Dish</b></th>
+        <th><b>Description</b></th>
+        <th><b>Price</b></th>
+      </tr>
+      <tr>
+        <td>Chicken Biryani</td>
+        <td>Chicken fry piece</td>
+        <td>₹200</td>
+      </tr>
+      <tr>
+        <td>Mutton Biryani</td>
+        <td>Mutton boneless</td>
+        <td>₹350</td>
+      </tr>
+      <tr>
+        <td>Chicken Boneless Biryani</td>
+        <td>Soft juicy boneless chicken</td>
+        <td>₹190</td>
+      </tr>
+      <tr>
+        <td>Chicken Roast Biryani</td>
+        <td>Roasted spicy chicken</td>
+        <td>₹250</td>
+      </tr>
+    </table>
+  </section>
+ 
+  <section>
+    <h2>Book a Table</h2>
+    <form>
+      <label for="name">Your Name:</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+ 
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+ 
+      <label for="date">Date:</label>
+      <input type="date" id="date" required>
+ 
+      <label for="time">Time:</label>
+      <input type="time" id="time" required>
+ 
+      <label for="people">Number of People:</label>
+      <input type="number" id="people" min="1" max="20" required>
+ 
+      <button type="submit">Reserve Table</button>
+    </form>
+  </section>
+ 
+  <section>
+    <h2>Contact Us</h2>
+    <p><strong>Email:</strong> contact@sattibabubiryani.com</p>
+    <p><strong>Phone:</strong> +91 98765 43210</p>
+    <p><strong>Address:</strong> 123 Spice Street, Biryani City, India</p>
+  </section>
+ 
+  <footer>
+    <p>&copy; 2025 Sattibabu Biryani. All rights reserved.</p>
+  </footer>
+ 
+</body>
+</html>
+ 
